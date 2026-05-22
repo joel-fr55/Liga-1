@@ -1,0 +1,37 @@
+liga1 pasos:
+-crear la carpeta(dotnet new console -o Liga1)
+-crear la clase liga1.cs
+
+-crear las variables
+-crear el metodo Contar() -bien
+-crear el metodo Conteo() -bien
+-crear el metodo Dias() -bien
+-crear el metodo Organizar() con constructor -bien
+-crear el metodo Victorias() -bien
+
+/agregar la variable victorias de los team
+-crear el metodo Mostrar()(muestra la pizarra de cada dia,juego,equipo) -bien
+-crear el metodo Resultado() -bien
+
+
+//crear el método Mostrar para mostrar cada partido
+-crear el metodo Mostrar() -bien
+
+
+
+//------------------------------ clase Organizar ---------------------
+crear una clase para ordenar los equipio con escritura
+-crear la clase Organizar -bien
+-crear las variables -bien
+-crear el metodo Entrada() -bien
+-crear el metodo Mostrar() -bien
+
+//arreglar la variable victoria y carrera
+-poner los if en la clase program -bien
+
+
+
+
+
+
+

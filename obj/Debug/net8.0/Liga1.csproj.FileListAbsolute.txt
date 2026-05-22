@@ -1,0 +1,29 @@
+C:\Users\PC\OneDrive\Escritorio\C#\Liga1\bin\Debug\net8.0\Liga1.exe
+C:\Users\PC\OneDrive\Escritorio\C#\Liga1\bin\Debug\net8.0\Liga1.deps.json
+C:\Users\PC\OneDrive\Escritorio\C#\Liga1\bin\Debug\net8.0\Liga1.runtimeconfig.json
+C:\Users\PC\OneDrive\Escritorio\C#\Liga1\bin\Debug\net8.0\Liga1.dll
+C:\Users\PC\OneDrive\Escritorio\C#\Liga1\bin\Debug\net8.0\Liga1.pdb
+C:\Users\PC\OneDrive\Escritorio\C#\Liga1\obj\Debug\net8.0\Liga1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\OneDrive\Escritorio\C#\Liga1\obj\Debug\net8.0\Liga1.AssemblyInfoInputs.cache
+C:\Users\PC\OneDrive\Escritorio\C#\Liga1\obj\Debug\net8.0\Liga1.AssemblyInfo.cs
+C:\Users\PC\OneDrive\Escritorio\C#\Liga1\obj\Debug\net8.0\Liga1.csproj.CoreCompileInputs.cache
+C:\Users\PC\OneDrive\Escritorio\C#\Liga1\obj\Debug\net8.0\Liga1.dll
+C:\Users\PC\OneDrive\Escritorio\C#\Liga1\obj\Debug\net8.0\refint\Liga1.dll
+C:\Users\PC\OneDrive\Escritorio\C#\Liga1\obj\Debug\net8.0\Liga1.pdb
+C:\Users\PC\OneDrive\Escritorio\C#\Liga1\obj\Debug\net8.0\Liga1.genruntimeconfig.cache
+C:\Users\PC\OneDrive\Escritorio\C#\Liga1\obj\Debug\net8.0\ref\Liga1.dll
+C:\Users\PC\OneDrive\Escritorio\otras c#\Liga1\bin\Debug\net8.0\Liga1.exe
+C:\Users\PC\OneDrive\Escritorio\otras c#\Liga1\bin\Debug\net8.0\Liga1.deps.json
+C:\Users\PC\OneDrive\Escritorio\otras c#\Liga1\bin\Debug\net8.0\Liga1.runtimeconfig.json
+C:\Users\PC\OneDrive\Escritorio\otras c#\Liga1\bin\Debug\net8.0\Liga1.dll
+C:\Users\PC\OneDrive\Escritorio\otras c#\Liga1\bin\Debug\net8.0\Liga1.pdb
+C:\Users\PC\OneDrive\Escritorio\otras c#\Liga1\obj\Debug\net8.0\Liga1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\OneDrive\Escritorio\otras c#\Liga1\obj\Debug\net8.0\Liga1.AssemblyInfoInputs.cache
+C:\Users\PC\OneDrive\Escritorio\otras c#\Liga1\obj\Debug\net8.0\Liga1.AssemblyInfo.cs
+C:\Users\PC\OneDrive\Escritorio\otras c#\Liga1\obj\Debug\net8.0\Liga1.csproj.CoreCompileInputs.cache
+C:\Users\PC\OneDrive\Escritorio\otras c#\Liga1\obj\Debug\net8.0\Liga1.dll
+C:\Users\PC\OneDrive\Escritorio\otras c#\Liga1\obj\Debug\net8.0\refint\Liga1.dll
+C:\Users\PC\OneDrive\Escritorio\otras c#\Liga1\obj\Debug\net8.0\Liga1.pdb
+C:\Users\PC\OneDrive\Escritorio\otras c#\Liga1\obj\Debug\net8.0\Liga1.genruntimeconfig.cache
+C:\Users\PC\OneDrive\Escritorio\otras c#\Liga1\obj\Debug\net8.0\ref\Liga1.dll
+C:\Users\PC\OneDrive\Escritorio\otras c#\Liga1\obj\Debug\net8.0\Liga1.sourcelink.json
